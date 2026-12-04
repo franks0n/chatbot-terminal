@@ -1,0 +1,113 @@
+{
+  "fallback": [
+    "Hmm, essa eu não entendi. Pode explicar de outro jeito? Digite 'ajuda' para ver o que eu sei fazer.",
+    "Ainda estou aprendendo e não peguei essa. Tente algo como 'que horas são' ou 'conte uma piada'.",
+    "Não sei responder isso ainda, mas o Frankson pode me ensinar. Digite 'ajuda' para ver meus comandos."
+  ],
+  "intencoes": [
+    {
+      "nome": "saudacao",
+      "padroes": ["oi", "ola", "e ai", "bom dia", "boa tarde", "boa noite", "eae", "opa", "salve"],
+      "respostas": [
+        "Olá, {nome}! Como posso ajudar?",
+        "Oi, {nome}! Bora conversar?",
+        "E aí, {nome}! Tudo certo por aí?"
+      ]
+    },
+    {
+      "nome": "como_vai",
+      "padroes": ["tudo bem", "como vai", "como voce esta", "como esta", "tudo certo"],
+      "respostas": [
+        "Tudo ótimo por aqui, só rodando em Python. E você?",
+        "Funcionando a 100%, sem nenhum bug à vista. E você, {nome}?"
+      ]
+    },
+    {
+      "nome": "quem_e_voce",
+      "padroes": ["quem e voce", "qual seu nome", "como voce se chama", "o que voce e", "voce e um robo"],
+      "respostas": [
+        "Sou um chatbot de terminal feito em Python. Funciono por regras, sem IA por trás, e cada resposta foi escrita à mão.",
+        "Sou um bot simples e orgulhoso, criado para treinar lógica e programação."
+      ]
+    },
+    {
+      "nome": "criador",
+      "padroes": ["quem te criou", "quem te fez", "quem e seu criador", "quem programou voce", "quem e o frankson"],
+      "respostas": [
+        "Fui criado pelo Frankson Carvalho, de Manaus. Ele mistura IA, automação e código escrito na mão.",
+        "Meu criador é o Frankson, um dev de Manaus que gosta de entregar apps rápido."
+      ]
+    },
+    {
+      "nome": "ajuda",
+      "padroes": ["ajuda", "help", "o que voce sabe fazer", "o que voce faz", "comandos"],
+      "respostas": [
+        "Posso: dizer as horas e a data, contar piadas, lembrar seu nome (diga 'meu nome é ...') e bater um papo básico. Para sair, digite 'tchau'."
+      ]
+    },
+    {
+      "nome": "piada",
+      "padroes": ["piada", "conte uma piada", "me faca rir", "me conta uma piada", "algo engracado"],
+      "respostas": [
+        "Por que o programador largou a namorada? Ela tinha muitos bugs e nenhuma documentação.",
+        "Um programador vai ao mercado. A esposa pede: 'Compre um pão e, se tiver ovos, traga seis'. Ele volta com seis pães. 'Tinha ovos', explica ele.",
+        "Existem 10 tipos de pessoas: as que entendem binário e as que não.",
+        "Qual o café favorito do programador? Java."
+      ]
+    },
+    {
+      "nome": "hora",
+      "padroes": ["que horas sao", "hora", "me diga as horas", "horas"],
+      "respostas": [
+        "Agora são {hora}.",
+        "São {hora} no relógio do seu computador."
+      ]
+    },
+    {
+      "nome": "data",
+      "padroes": ["que dia e hoje", "data", "qual a data de hoje", "dia de hoje"],
+      "respostas": [
+        "Hoje é {data}.",
+        "A data de hoje é {data}."
+      ]
+    },
+    {
+      "nome": "meu_nome",
+      "padroes": ["qual e o meu nome", "como eu me chamo", "voce sabe meu nome", "sabe meu nome"],
+      "respostas": ["-"],
+      "acao": "meu_nome"
+    },
+    {
+      "nome": "obrigado",
+      "padroes": ["obrigado", "obrigada", "valeu", "muito obrigado", "brigado"],
+      "respostas": [
+        "Por nada, {nome}!",
+        "Disponha! Qualquer coisa é só chamar."
+      ]
+    },
+    {
+      "nome": "ia",
+      "padroes": ["voce usa ia", "voce e uma ia", "voce e inteligente", "inteligencia artificial"],
+      "respostas": [
+        "Eu uso só regras e comparação de texto, sem IA. Quem me fez sabe usar IA, mas também sabe programar sem ela."
+      ]
+    },
+    {
+      "nome": "python",
+      "padroes": ["python", "voce gosta de python", "programacao", "voce sabe programar"],
+      "respostas": [
+        "Python é a minha casa! Tudo aqui foi escrito nele, com um pouco de lógica e muito café.",
+        "Programar é montar lógica em passos pequenos. E eu sou a prova de que dá certo."
+      ]
+    },
+    {
+      "nome": "despedida",
+      "padroes": ["tchau", "adeus", "ate logo", "ate mais", "sair", "fui", "encerrar"],
+      "respostas": [
+        "Até logo, {nome}! Foi bom conversar.",
+        "Tchau, {nome}! Volte quando quiser."
+      ],
+      "acao": "sair"
+    }
+  ]
+}
